@@ -1,0 +1,43 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    margin-top: 200px;
+    font-size: 1.5em;
+    background-color: #798BF2
+    
+}
+
+h1{
+    color: #282059;
+}
+
+p{
+    font-weight: bold;
+    font-size: 1em;
+    color: #1F1A26;
+}
+
+input{
+    margin: 20px;
+    padding: 5px;
+    border-color: black;
+    border-radius: 10px;
+    font-size: 0.9em;
+}
+
+button{
+    color: white;
+    background-color: #1F1A26;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+
+div{
+    background-color: #F2EDA7;
+    padding: 65px;
+    border-radius: 20px;
+    margin: 30px;
+    box-shadow: 5px 5px 30px #282059;
+}

@@ -1,0 +1,17 @@
+- Concluir o curso de HTML5 e CSS3
+
+- Estudar muito sobre funções em JS
+	* Arrow Function
+	* Callbacks
+	* Iife
+	* Funções anônimas
+	* JS Funcional
+
+- Estudar sobre objetos
+	*POO (Programação orientada a objetos
+
+- Estudar modularização
+- Estudar expressões regulares
+- Estudar JSON
+- Estudar AJAX
+- Estudar NodeJS

@@ -1,0 +1,81 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body{
+    background-color: #027373;
+    color: #038C7F;
+}
+
+header{
+    text-align: center;
+    margin: 30px 0px 40px 0px;
+    color: #F2E7DC;
+}
+
+section{
+    text-align: center;
+    background-color: #F2E7DC;
+    padding: 100px;
+    margin: auto ;
+    height: 60%;
+    width: 60%;
+    border-radius: 10px 40px;
+    box-shadow: 5px 5px 30px #0D0D0D;
+    transition: transform 1.0s ease;
+    overflow-wrap: break-word; /* Adicional uma quebra de texto que se ajusta com o tamanho da section*/
+    white-space: normal; 
+}
+
+section:hover{
+    transform: scale(1.1);
+    box-shadow: 5px 5px 8px #A9D9D0;
+}
+
+section > div > label{
+    margin: 7px;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+section > div > input{
+    text-align: center;
+    padding: 3px;
+    border-radius: 10px;
+    border: 2px solid #0D0D0D;
+}
+
+input:hover{
+    border: 2px solid #038C7F;
+}
+
+section > div > button{
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #038C7F;
+    font-weight: bold;
+    
+}
+
+button:hover{
+    background-color: #027373;
+    cursor: pointer;
+}
+
+section > div > p{
+    margin-top: 40px;
+    font-weight: bold;
+    font-size: 1.4em;
+}
+
+
+footer{
+    text-align: center;
+    margin-top: 60px;
+    font-weight: bold;
+    color: #0D0D0D;
+}
